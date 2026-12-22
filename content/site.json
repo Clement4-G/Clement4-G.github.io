@@ -377,8 +377,8 @@
       "art": "seigaiha",
       "body": [
         {
-          "fr": "Je cherche un stage : dites-moi en deux lignes ce que vous proposez, par LinkedIn, GitHub ou e-mail.",
-          "en": "I’m looking for an internship: tell me in two lines what you have in mind, through LinkedIn, GitHub or email."
+          "fr": "Dites-moi en deux lignes ce que vous proposez, par LinkedIn, GitHub ou e-mail.",
+          "en": "Tell me in two lines what you have in mind, through LinkedIn, GitHub or email."
         }
       ],
       "tools": [],
@@ -843,10 +843,6 @@
     }
   ],
   "featured": "tethys",
-  "seeking": {
-    "fr": "Je cherche un stage. Écrivez-moi.",
-    "en": "I’m looking for an internship. Get in touch."
-  },
   "fastPlacement": {
     "echiquier": "apropos"
   },

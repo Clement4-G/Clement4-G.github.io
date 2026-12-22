@@ -84,10 +84,9 @@ test('les numéros de la version rapide se suivent dans l\'ordre de lecture', ()
   }
   expect(fr).toContain('href="#featured"');
 });
-test('je dis ce que je cherche, en haut de page et au contact', () => {
-  const hero = fr.slice(0, fr.indexOf('</header>'));
-  expect(hero).toContain(content.seeking.fr.replaceAll("'", '&#39;')); expect(en).toContain(content.seeking.en.replaceAll("'", '&#39;'));
-  expect(content.paintings.contact.body[0].fr).toContain('stage');
+test('sans statut de recherche, la page n’en affiche aucun', () => {
+  expect(content.seeking).toBeUndefined();
+  expect(fr).not.toContain('class="seeking"'); expect(en).not.toContain('class="seeking"');
 });
 test('chaque chiffre affiché est réel : le nombre de tests annoncé ne dépasse jamais le vrai', () => {
   const ids = Object.entries(content.paintings).filter(([, p]) => p.figure).map(([id]) => id).sort();
